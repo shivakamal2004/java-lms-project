@@ -47,3 +47,8 @@ Technologies used in the project:
 4. Monitor assigned courses, set tasks for students, and track their performance.
 5. Students can log in at `/student` using their credentials.
 6. Register for courses, complete assigned tasks, and participate in quizzes.
+
+
+<img width="1488" height="837" alt="login" src="https://github.com/user-attachments/assets/a369d0f6-d460-482b-a30d-619db8715a91" />
+<img width="1363" height="768" alt="admin dashboard" src="https://github.com/user-attachments/assets/c72900a9-9de4-4d25-8b86-a14e8059d962" />
+
